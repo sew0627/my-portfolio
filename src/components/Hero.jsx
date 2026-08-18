@@ -306,9 +306,9 @@ const Hero = () => {
               <a href={`https://mail.google.com/mail/?view=cm&fs=1&to=${config.EMAIL}`} target="_blank" rel="noopener noreferrer" className="icon-btn" title="Email">
                 <Mail size={17} />
               </a>
-              <span style={{ fontSize: '0.75rem', color: 'var(--text-muted)', marginLeft: '0.25rem' }}>
+              <a href={`https://mail.google.com/mail/?view=cm&fs=1&to=${config.EMAIL}`} target="_blank" rel="noopener noreferrer" style={{ fontSize: '0.75rem', color: 'var(--text-muted)', marginLeft: '0.25rem', textDecoration: 'none', transition: 'color 0.2s' }} onMouseOver={e => e.currentTarget.style.color = 'var(--accent)'} onMouseOut={e => e.currentTarget.style.color = 'var(--text-muted)'}>
                 {config.EMAIL}
-              </span>
+              </a>
             </motion.div>
           </div>
 
