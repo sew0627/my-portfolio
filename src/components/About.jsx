@@ -10,7 +10,7 @@ const fadeIn = (delay = 0) => ({
 });
 
 const STATS = [
-  { value: '3.51', label: 'Current GPA', color: 'var(--accent)' },
+  { value: '3.47', label: 'Current GPA', color: 'var(--accent)' },
   { value: '5+',   label: 'Certifications', color: 'var(--accent-2)' },
   { value: '4+',   label: 'Projects Built', color: '#00ff88' },
 ];

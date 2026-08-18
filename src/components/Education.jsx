@@ -129,7 +129,7 @@ const Education = () => {
             }}>
               <div>
                 <div style={{ fontSize: '0.65rem', fontWeight: 600, letterSpacing: '0.1em', color: 'var(--text-muted)', textTransform: 'uppercase', marginBottom: '0.2rem' }}>Current GPA</div>
-                <div style={{ fontFamily: 'var(--font-display)', fontSize: '1.6rem', fontWeight: 800, color: 'var(--accent)', lineHeight: 1 }}>3.51</div>
+                <div style={{ fontFamily: 'var(--font-display)', fontSize: '1.6rem', fontWeight: 800, color: 'var(--accent)', lineHeight: 1 }}>3.47</div>
               </div>
               <div style={{ width: 1, height: 40, background: 'var(--border)' }} />
               <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', lineHeight: 1.5 }}>
