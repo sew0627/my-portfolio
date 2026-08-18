@@ -8,6 +8,7 @@ export const config = {
   PHONE_HREF: "+94754787230",
   LINKEDIN_URL: "https://www.linkedin.com/in/sewmini-chanchala-066387336",
   GITHUB_URL: "https://github.com/sew0627",
+  CV_URL: "/Sewmini.pdf",
   
   PROJECTS: [
     {
@@ -17,7 +18,7 @@ export const config = {
       technologies: "Python, Pandas, YouTube API, Matplotlib, Streamlit",
       image: "/intellistream.jpg",
       github: "https://github.com/sew0627/intellistream-analytics",
-      demo: "demo",
+      demo: "https://intellistream.streamlit.app/",
       points: [
         "Developing a data analysis platform for collecting, processing, and analyzing YouTube channel and video data.",
         "Performing data cleaning, exploratory data analysis, and visualization to identify trends and meaningful insights.",
@@ -59,22 +60,44 @@ export const config = {
       technologies: "Python, NLP, Google Gemini API, Vercel",
       image: "/resume_analyzer.jpg",
       github: "https://github.com/sew0627/ai-resume-analyzer",
-      demo: "demo",
+      demo: "https://cvanalyzerai.vercel.app/",
       points: [
         "Developing an AI-powered application that analyzes resumes against specific job requirements.",
         "Implementing resume parsing to identify relevant skills, qualifications, and potential areas for improvement.",
         "Exploring Natural Language Processing and AI techniques for automated resume evaluation and job-role matching."
       ],
+    },
+    {
+      id: "sl_it_job_market",
+      name: "Sri Lankan IT Job Market Analytics Dashboard",
+      subtitle: "Data Analytics Project",
+      technologies: "Power BI, Power Query, DAX, ETL, Data Modeling",
+      image: "/project-images/001(1).png",
+      github: null,
+      demo: [
+        "/project-images/001(1).png",
+        "/project-images/001(2).png",
+        "/project-images/001(3).png",
+        "/project-images/001(4).png",
+        "/project-images/001(5).png"
+      ],
+      points: [
+        "Integrated and transformed IT job vacancy data from ITPro.lk and ikman.lk using a Power Query ETL pipeline.",
+        "Performed data cleaning, schema standardization, deduplication, and feature engineering to classify jobs.",
+        "Developed DAX measures and a DateTable for KPI and time-series analysis.",
+        "Designed a 3-page interactive Power BI dashboard analyzing IT job demand, career opportunities, and market trends."
+      ],
     }
   ],
 
   SKILLS: {
-    "Programming Languages": ["Python", "C", "C++", "SQL", "PHP", "JavaScript"],
-    "Web Development": ["HTML", "CSS", "JavaScript", "PHP", "React.js"],
+    "Programming Languages": ["Python", "SQL", "C", "C++", "PHP", "JavaScript"],
+    "Data Modelling Tools": ["Draw.io", "MySQL Workbench", "PlantUML"],
+    "Data Analysis & Visualization": ["Pandas", "Matplotlib", "Power BI", "Tableau", "Jupyter Notebook"],
+    "Data Engineering": ["Data Pipelines", "ETL", "Data Wrangling", "Data Processing"],
     "Databases": ["MySQL"],
-    "Data and Business Intelligence": ["Pandas", "Matplotlib", "Power BI", "Tableau", "Jupyter Notebook"],
-    "Developer Tools": ["Git", "GitHub", "Docker", "Laragon", "XAMPP"],
-    "Design Tools": ["Adobe Illustrator", "Adobe Photoshop", "Figma"]
+    "Cloud Data Platform": ["Snowflake"],
+    "Developer Tools": ["Git", "GitHub", "Docker", "Laragon", "XAMPP"]
   },
 
   ADDITIONAL_SKILLS: {
@@ -90,7 +113,7 @@ export const config = {
       institution: "University of Colombo School of Computing (UCSC)",
       period: "2024 — Present",
       degree: "B.Sc. in Information Systems",
-      details: "Current GPA: 3.51"
+      details: "Current GPA: 3.47"
     },
     {
       institution: "Rathnavali Balika Vidyalaya — Gampaha",
